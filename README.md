@@ -40,7 +40,7 @@ The application classifies images found in the `src/images` directory against a 
     This will place the `clip-image-encoder-quant-int8.ort` and `clip-text-encoder-quant-int8.ort` files into the `src/clip_quant_models/` directory.
 
 3.  **Vocabulary File**:
-    *   Place the `bpe_vocab` file (required by the tokenizer) into the `src/main/resources/` directory.
+    The `bpe_vocab` file, required by the tokenizer, is included in the `src/main/resources/` directory of this repository.
 
 4.  **Input Data**:
     *   Place your `.jpeg` or `.png` images into the `src/images/` directory.
