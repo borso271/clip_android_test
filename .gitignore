@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+/build/
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration
+local.properties
+
+# Compiled output
+*.jar
+*.class
+
+# Logs
+*.log
+
+# Models and large files
+src/clip_quant_models/
+
+# OS generated files
+.DS_Store
+Thumbs.db
